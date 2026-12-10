@@ -118,6 +118,94 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: **GLX Mail Server 1.4.1** (09.12.2026).
+
+### 🚀 Installation und Betrieb
+
+- 📄 **Eine einzige Installationsdatei** (`GLX-Mail-Installation-1.4.1.php`): hochladen, im Browser öffnen, der Assistent prüft den Server, entpackt GLX Mail, legt den Datenordner an und löscht sich danach selbst.
+- 🖥️ **Oder von Windows aus**: das mitgelieferte Programm `GLX Mail Server.exe` installiert per SSH.
+- 📚 Anleitungen auf Deutsch und Englisch liegen bei.
+- ✅ **Voraussetzungen**: PHP ab 8.1 mit den Erweiterungen openssl, sodium, mbstring und iconv.
+- 🔄 **Signierte Updates** direkt in der App: ohne gültige Unterschrift wird nichts eingespielt. Einstellungen und Datenordner bleiben unberührt, die alte Version wird vorher gesichert, die letzten 5 Versionen bleiben erhalten.
+- ☁️ Auch als **GLX Mail Modul** in der GLX Cloud zu haben.
+
+### 👥 Benutzer und Verwaltung
+
+- 👤 Mehrere Benutzer mit eigenen Mailkonten, Kontakten, Kalendern und Sicherungen; alle Kennwörter verschlüsselt mit dem Schlüssel des Benutzers.
+- 🛠️ **Verwaltung für Admins**: Benutzer anlegen, sperren, Rechte vergeben, Kennwort-Link zum Zurücksetzen schicken, entfernen; Anträge auf Benutzernamen bearbeiten; verbundene Windows-Programme sehen und benennen.
+- 📝 Neue Benutzer legt der Admin an, oder sie **registrieren sich selbst** (abschaltbar).
+- 📬 **Eigene Postfächer vergeben** (mit Plesk): Interessenten melden sich zur Probe an, bestätigen per Link und bekommen eine Adresse deiner Domain. Schutz ohne Google-Captcha: Schiebe-Puzzle, verstecktes Fallenfeld, Mindestzeit, höchstens 3 Anfragen je Stunde und IP, je E-Mail-Adresse nur eine Probe. So läuft auch das GLX Mail Postfach.
+- 📱 **Geräte**: Liste aller angemeldeten Geräte, einzeln abmelden.
+- 🔑 14 Tage kostenlos testen, danach mit Lizenz-Token freischalten.
+
+### 📱 Im Browser und als App
+
+- 🌐 Läuft im Browser – im **GLX Browser, Chrome, Edge, Firefox oder Safari** – und lässt sich als **App (PWA)** mit eigenem Symbol installieren: am PC über Edge oder Chrome, am iPhone über Safari > „Zum Home-Bildschirm“, an Android über Chrome.
+- ✈️ **Offline**: Ordner und Mails bleiben auf dem Gerät gespeichert; Änderungen warten und werden übertragen, sobald wieder Netz da ist.
+- 🔔 **Push-Mitteilungen** bei neuer Mail und für Termin-Erinnerungen, vom Server selbst verschlüsselt – der Push-Dienst des Browsers sieht nur Datensalat.
+- 👆 **Bedienung am Handy**: langes Drücken öffnet das Kontextmenü; **Wischen** nach links und rechts sowie Wischen und Halten sind frei belegbar mit Gelesen/Ungelesen, Löschen, Verschieben, Archivieren, Spam melden, Wichtig oder Nichts.
+- 🔳 **QR-Code**: ein Gerät mit einem Scan anmelden.
+- 📲 **Teilen am iPhone**: Fotos und Dokumente aus dem Teilen-Menü landen als Anhang in einer neuen Mail (Kurzbefehl „Teilen mit GLX Mail“).
+
+### ✉️ Mails
+
+- 📮 Beliebig viele **IMAP/SMTP-Konten** je Benutzer. Server werden automatisch gefunden: feste Tabelle für 13 Anbieter (web.de, GMX, Gmail, T-Online, Outlook, Yahoo, iCloud, AOL, freenet, Arcor, Posteo, mailbox.org, IONOS), sonst Anbieter-Autoconfig, Thunderbird-Datenbank, MX- und SRV-Einträge.
+- 🧭 Drei Spalten, Suche, Ziehen in Ordner, Mehrfachauswahl, Rückgängig nach Löschen und Spam melden, Ordner anlegen, umbenennen und löschen, Ordner abonnieren.
+- 📎 Anhänge mit Vorschaubild, große Fotos werden beim Senden verkleinert.
+- ✍️ Signaturen, Textbausteine, E-Mail-Hintergrund, 6 GIF-Vorlagen und **KLIPY GIF-Suche** (Schlüssel trägt der Admin ein), Rechtschreibprüfung in 19 Sprachen.
+- 🌍 **Übersetzen** in **31 Sprachen**: ohne Schlüssel kostenlos über MyMemory, mit Schlüssel über DeepL oder Google Cloud Translation.
+- 🖼️ Bilder aus dem Internet: nie, nur bei vertrauten Absendern oder immer.
+- 📄 EML importieren und exportieren.
+
+### 📅 Kalender
+
+- 🗓️ Ansichten Demnächst, Monat, Woche, Liste, mit Kalenderwochen.
+- ☁️ Eigene Kalender, **Nextcloud, iCloud und CalDAV**, Abos über eine `.ics`-Adresse, Import von `.ics`-Dateien, Geburtstage aus dem Adressbuch, Wiederholungen und Zeitzonen.
+- 🔔 Zwei Erinnerungen je Termin mit **20 Tönen** (dieselben wie in GLX Mail für Windows), auch als Push aufs Handy.
+- 🗓️ Den Kalender gibt es zusätzlich als **eigene App** (GLX Kalender) mit eigenem Symbol.
+
+### 👥 Adressbuch
+
+- Name, Firma, Position, mehrere E-Mail-Adressen, Telefonnummern und Anschriften, Geburtstag, Webseite, Notiz, Gruppen und Kontaktbild.
+- **Import**: vCard aus Outlook, Apple, Google, Thunderbird und Handys, CSV aus Outlook, Google und Thunderbird, LDIF aus Thunderbird. **Export** als vCard 4.0 mit Bildern.
+
+### 🛡️ Spam, Sicherheit und Sicherung
+
+- 🚫 **Spam an GLX Mail Guard melden** (Nextcloud-App oder GLX Cloud): Adresse oder ganzer Absender-Server kommt in die gemeinsame Sperrliste von GLX Mail Guard und GLX Spam Guard.
+- 🔍 **GLX Sicherheitscheck** für E-Mail-Adressen und Links (CERT Polska, Phishing.Database, optional Google Web Risk).
+- 💾 **Sicherung** je Benutzer stündlich, täglich, wöchentlich oder monatlich, die letzten 5 Stände bleiben; jede Mail liegt nur einmal verschlüsselt auf dem Server. Sicherung öffnen und Mails zurückholen.
+
+### 🎨 Designs und Sprache
+
+12 Designs: **GLX Neon · Dunkel · Hell · Schwarz · Ozean · Wald · Abendrot · Rubin · Sand · Lavendel · Silbermuschel · Hoher Kontrast** – Oberfläche in Deutsch und Englisch, Text und Symbole bis 200 % vergrößerbar, 3D-Symbole in der Kopfleiste.
+
+<details>
+<summary>⚙️ Alle 20 Einstellungsbereiche</summary>
+
+Design · Lesbarkeit · Mailkonten · Signaturen · Textbausteine · Handy und Geräte · Mitteilungen · Kalender · Offline und Sicherheit · Vertraute Absender · Spam und Mail Guard · GLX Sicherheitscheck · Sicherung · Benutzerkonto · Verwaltung* · KLIPY GIF-Suche* · Übersetzen* · Lizenz · Hilfe und Neues · Über GLX Mail
+
+\* nur für Admins
+
+</details>
+
+### 🔗 So spielen die drei zusammen
+
+| | GLX Mail Server | GLX Mail Postfach | GLX Mail für Windows |
+|---|---|---|---|
+| Was | Webmail auf **deinem** Server | **dein Konto** auf dem GLX Mail Server von GLX Tools | Mailprogramm auf deinem PC |
+| Wer betreibt den Server | du | GLX Tools | – (läuft lokal, verbindet sich auf Wunsch mit Server oder Postfach) |
+| Zugriff | Browser und App | Browser und App | Windows-Programm |
+
+- 🔄 [GLX Mail für Windows](https://github.com/Dreamdancer100/GLX-Mail-Windows) verknüpft sich mit dem Server: Mailkonten, Kontakte, Kalender und gemeinsame Einstellungen wandern hin und her, und per **QR-Code** bekommt das Handy GLX Mail vom Server als App.
+- ☁️ Das [GLX Mail Postfach](https://github.com/Dreamdancer100/GLX-Mail-Postfach-Mailbox-) ist genau diese Webanwendung, fertig betrieben von GLX Tools – mit eigener Adresse `name@post.glx-tools.de`.
+- 🧩 Gleiche Designs, gleiche Töne, gleiches Adressbuch- und Kalenderformat auf allen Wegen.
+<!-- glx-inhalt:end -->
+
+---
+
 <!-- glx-family:start -->
 ## 🧭 Die GLX Programmfamilie
 
