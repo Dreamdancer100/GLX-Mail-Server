@@ -216,7 +216,6 @@ GLX Mail Server belongs to these GLX program groups:
 - [GLX Mail Guard](https://github.com/Dreamdancer100/GLX-Mail-Guard) – Nextcloud app: one block list for all mail accounts
 - [GLX MailGuard Server](https://github.com/Dreamdancer100/GLX-MailGuard-Server) – self-hosted spam and mail protection for your mail server
 - [GLX Spam Guard](https://github.com/Dreamdancer100/GLX-Spam-Guard) – spam filter for Windows with block and allow lists
-- [GLX Mail Reload](https://github.com/Dreamdancer100/Nextcloud-GLX-Mail-Reload) – Nextcloud app that keeps Nextcloud Mail up to date
 
 🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
 <!-- glx-family:end -->
